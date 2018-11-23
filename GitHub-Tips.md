@@ -1,4 +1,4 @@
-git branch  * master
+> git branch  * master
 
 How to Create a branch 
 To create a branch 
